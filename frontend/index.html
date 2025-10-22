@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de Eventos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Gestor de Eventos</h1>
+      <p class="subtitle">Organiza tus eventos de manera simple y elegante</p>
+    </header>
+
+    <div class="main-grid">
+      <div class="form-card">
+        <h2>Crear Evento</h2>
+        
+        <div class="form-group">
+          <label for="title">Título del Evento</label>
+          <input id="title" type="text" placeholder="Ej: Reunión de equipo" />
+        </div>
+
+        <div class="date-time-grid">
+          <div class="form-group">
+            <label for="date">Fecha</label>
+            <input id="date" type="date" />
+          </div>
+          <div class="form-group">
+            <label for="time">Hora</label>
+            <input id="time" type="time" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="location">Ubicación</label>
+          <input id="location" type="text" placeholder="Ej: Sala de conferencias" />
+        </div>
+
+        <div class="form-group">
+          <label for="description">Descripción</label>
+          <textarea id="description" placeholder="Agrega detalles sobre el evento..."></textarea>
+        </div>
+
+        <button id="save-btn" class="btn btn-primary">Guardar Evento</button>
+      </div>
+
+      <div class="events-section">
+        <div class="events-header">
+          <h2>📅 Mis Eventos</h2>
+          <div class="events-count" id="events-count">0 eventos</div>
+        </div>
+        <div class="events-grid" id="events-list"></div>
+      </div>
+    </div>
+
+    <!-- Sección de Registro de Participantes -->
+    <div class="registration-section">
+      <div class="registration-card">
+        <div class="registration-header">
+          <h2>Registro de Participantes</h2>
+          <p class="registration-subtitle">Suscríbete a un evento y recibe notificaciones por correo</p>
+        </div>
+
+        <form id="register-form" class="registration-form">
+          <div class="form-group">
+            <label for="p-name">
+              <span class="label-icon">👤</span>
+              Nombre Completo
+            </label>
+            <input id="p-name" type="text" placeholder="Ej: Juan Pérez" required />
+          </div>
+
+          <div class="form-group">
+            <label for="p-email">
+              <span class="label-icon">📧</span>
+              Correo Electrónico
+            </label>
+            <input id="p-email" type="email" placeholder="ejemplo@correo.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="p-event">
+              <span class="label-icon">🎯</span>
+              Selecciona el Evento
+            </label>
+            <select id="p-event" required>
+              <option value="">Cargando eventos...</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-register">
+            <span class="btn-icon">📩</span>
+            Registrarse al Evento
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
